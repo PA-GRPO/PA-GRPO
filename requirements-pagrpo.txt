@@ -204,7 +204,7 @@ typing-inspection==0.4.2
 typing_extensions==4.15.0
 tzdata==2025.2
 urllib3==2.5.0
-uvicorn==0.38.0
+uvicorn==0.40.0
 uvloop==0.22.1
 -e git+https://github.com/volcengine/verl.git@0eb50ec4a33cda97e05ed8caab9c7f17a30c05a9#egg=verl
 virtualenv==20.35.4
